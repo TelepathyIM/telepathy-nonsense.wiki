@@ -60,8 +60,8 @@ Script:
     mkdir $CM_DIR
     
     cd $CM_DIR
-    ln -s $TOP_DIR/telepathy-nonsense/*cc .
-    ln -s $TOP_DIR/telepathy-nonsense/*hh .
+    ln -s $TOP_DIR/telepathy-nonsense/*.cc .
+    ln -s $TOP_DIR/telepathy-nonsense/*.hh .
     ln -s $TOP_DIR/telepathy-nonsense/*.in .
     
     mkdir qxmpp
@@ -76,7 +76,6 @@ Script:
     cat <<'EOF' > cmake.sh
     #!/bin/sh
     
-    CM_DIR=telepathy-qt/examples/nonsense
     TOP_DIR=`pwd`
     
     cd telepathy-qt/examples
